@@ -143,13 +143,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .contact-grid,.other-grid{grid-template-columns:1fr}
 }
 .mbar{display:none}
-@media (max-width:520px){
+/* 전화·문자 하단 버튼: 터치 기기(휴대폰·태블릿)에서만 표시 */
+@media (hover:none) and (pointer:coarse){
   .float-blog{display:none}
   .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;box-shadow:0 -4px 14px #0002;padding-bottom:env(safe-area-inset-bottom);background:#fff}
   .mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:56px;font-weight:700;font-size:17px;text-decoration:none}
   .mbar .mcall{background:var(--brand);color:#fff}
   .mbar .msms{background:#fff;color:var(--brand);border-top:1px solid var(--line)}
   body{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+}
+@media (max-width:520px){
+  .float-blog{display:none}
   .wrap{padding:0 16px}
   .top{padding:12px 16px}
   nav{gap:12px;font-size:14px}
