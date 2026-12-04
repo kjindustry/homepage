@@ -156,13 +156,13 @@ nav a.navblog{color:#fff;background:#03c75a;padding:0 10px}
 }
 .mbar{display:none}
 /* 전화·문자 하단 버튼: 터치 기기(휴대폰·태블릿)에서만 표시 */
-@media (hover:none) and (pointer:coarse){
-  .float-blog{display:none}
-  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;box-shadow:0 -4px 14px #0002;padding-bottom:env(safe-area-inset-bottom);background:#fff}
-  .mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:56px;font-weight:700;font-size:17px;text-decoration:none}
-  .mbar .mcall{background:var(--brand);color:#fff}
-  .mbar .msms{background:#fff;color:var(--brand);border-top:1px solid var(--line)}
-  body{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+@media (max-width:1024px){
+  .is-touch .float-blog{display:none}
+  .is-touch .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;box-shadow:0 -4px 14px #0002;padding-bottom:env(safe-area-inset-bottom);background:#fff}
+  .is-touch .mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:56px;font-weight:700;font-size:17px;text-decoration:none}
+  .is-touch .mbar .mcall{background:var(--brand);color:#fff}
+  .is-touch .mbar .msms{background:#fff;color:var(--brand);border-top:1px solid var(--line)}
+  .is-touch body{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
 }
 @media (max-width:480px){
   .float-blog{display:none}
@@ -188,6 +188,7 @@ nav a.navblog{color:#fff;background:#03c75a;padding:0 10px}
   gtag('config', 'G-4BS2WVFW9C');
 </script>
 <script src="/assets/analytics.js?v=2" defer></script>
+<script>(function(){try{var d=document.documentElement;if(navigator.maxTouchPoints>0||"ontouchstart" in window||matchMedia("(any-pointer:coarse)").matches)d.className+=" is-touch"}catch(e){}})();</script>
 </head>
 <body>
 
