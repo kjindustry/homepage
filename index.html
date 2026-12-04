@@ -154,8 +154,14 @@ nav a.navblog{color:#fff;background:#03c75a;padding:0 10px}
   .biz,.area-grid,.about,.places,.contact-grid{grid-template-columns:1fr}
   .hero::before{width:55%;height:60%}
 }
+.mbar{display:none}
 @media (max-width:480px){
   .float-blog{display:none}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;box-shadow:0 -4px 14px #0002;padding-bottom:env(safe-area-inset-bottom);background:#fff}
+  .mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:56px;font-weight:700;font-size:17px;text-decoration:none}
+  .mbar .mcall{background:var(--brand);color:#fff}
+  .mbar .msms{background:#fff;color:var(--brand);border-top:1px solid var(--line)}
+  body{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
   .items{grid-template-columns:1fr 1fr;gap:8px}
   .items li{padding:10px 12px;gap:8px;min-width:0;word-break:keep-all;overflow-wrap:anywhere}
   .col{padding:22px 18px}
@@ -177,7 +183,7 @@ nav a.navblog{color:#fff;background:#03c75a;padding:0 10px}
   gtag('js', new Date());
   gtag('config', 'G-4BS2WVFW9C');
 </script>
-<script src="/assets/analytics.js" defer></script>
+<script src="/assets/analytics.js?v=2" defer></script>
 </head>
 <body>
 
@@ -362,6 +368,7 @@ nav a.navblog{color:#fff;background:#03c75a;padding:0 10px}
 </main>
 
 <a class="float-blog" href="https://blog.naver.com/moomyoung-"><span class="nmark">N</span>시공사진 보기</a>
+<div class="mbar" role="navigation" aria-label="빠른 문의"><a class="mcall" href="tel:01092346107">📞 전화 문의</a><a class="msms" href="sms:01092346107">💬 문자 문의</a></div>
 
 <footer>
   <div class="wrap">
