@@ -1,0 +1,158 @@
+/* 앵글·사다리 상세 페이지 공통 스타일 (첫 페이지와 같은 명함 테마) */
+:root{
+  --brand:#053b88;
+  --brand-deep:#032b66;
+  --sky:#3c7cc0;
+  --ink:#0b2a5e;
+  --steel:#4f6383;
+  --plate:#eef3fa;
+  --paper:#ffffff;
+  --line:#d3deee;
+  --display:"Gothic A1","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.7;word-break:keep-all}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid #8fc1ff;outline-offset:3px}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.25;text-wrap:balance;margin:0}
+.blue{background-color:var(--brand);background-image:url("../img/hex.svg");color:#fff}
+
+/* 상단 */
+header{border-bottom:1px solid #ffffff22}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;flex-wrap:wrap;max-width:1120px;margin:0 auto}
+.top img{height:38px;width:auto;display:block}
+nav{display:flex;gap:22px;flex-wrap:wrap;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:#ffffffcc}
+nav a:hover,nav a[aria-current]{color:#fff}
+nav a[aria-current]{border-bottom:2px solid #fff}
+nav a.navblog{color:#fff;background:#03c75a;padding:0 10px}
+
+/* 페이지 머리 */
+.page-head{position:relative;overflow:hidden;padding:56px 0 64px}
+.page-head::before{content:"";position:absolute;left:0;bottom:0;width:30%;height:80%;background:linear-gradient(160deg,#4f8fd4,#3a76bb);opacity:.6;clip-path:polygon(0 0,100% 100%,0 100%)}
+.page-head .wrap{position:relative}
+.crumb{font-size:14px;color:#ffffffb3;margin:0 0 14px}
+.crumb a{text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.page-head h1{font-size:clamp(30px,4.6vw,48px);font-weight:900}
+.page-head .sub{font-size:19px;color:#ffffffde;margin:16px 0 28px;max-width:34em}
+.range{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:-8px 0 28px;padding:0;max-width:46em}
+.range li{border:1.5px solid #ffffff8c;color:#fff;font-weight:700;font-size:15px;padding:5px 12px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;font-weight:700;text-decoration:none;border:2px solid #fff}
+.btn.blogbtn{background:#03c75a;border-color:#03c75a;color:#fff}
+.btn.reviewbtn{background:#fbbc04;border-color:#fbbc04;color:#1a1a1a}
+.btn.nreviewbtn{background:#03c75a;border-color:#03c75a;color:#fff}
+.revlinks{margin:16px 0 0;font-size:14px;color:#ffffffb3}
+.revlinks a{color:#fff;font-weight:700;margin-left:10px;text-decoration:underline;text-underline-offset:3px}
+.btn.main{background:#fff;color:var(--brand)}
+.btn.sub{color:#fff}
+.btn:hover{transform:translateY(-1px)}
+
+/* 섹션 */
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:28px;flex-wrap:wrap}
+.sec-head .code{font-family:var(--display);font-weight:900;font-size:14px;color:#fff;background:var(--brand);padding:2px 9px}
+.sec-head h2{font-size:clamp(24px,3.2vw,34px);font-weight:900;color:var(--brand)}
+.sec-head p{flex-basis:100%;margin:4px 0 0;color:var(--steel)}
+
+/* 특징 카드 */
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.points li{background:var(--plate);border-top:6px solid var(--brand);padding:22px 24px}
+.points li:nth-child(2){border-top-color:var(--sky)}
+.points b{display:block;font-family:var(--display);font-size:20px;color:var(--brand);margin-bottom:6px}
+.points span{color:var(--steel);font-size:16px}
+
+/* 제품 목록 */
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.products li{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;border:1px solid var(--line);background:var(--paper);padding:14px}
+.products img{width:120px;height:120px;object-fit:cover;display:block}
+.products h3{font-size:19px;color:var(--brand);margin-bottom:4px}
+.products p{margin:0;color:var(--steel);font-size:15px}
+
+/* 색상·제품 안내 (사진 없이) */
+.colors{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.colors li{display:flex;gap:18px;align-items:center;border:1px solid var(--line);background:var(--plate);padding:20px 22px}
+.colors .swatch{flex:none;width:56px;height:56px;border:1px solid #0002}
+.colors .swatch.num{display:grid;place-items:center;background:var(--brand);color:#fff;font-family:var(--display);font-weight:900;font-size:24px;border:0}
+.colors h3{font-size:19px;color:var(--brand);margin-bottom:4px}
+.colors p{margin:0;color:var(--steel);font-size:15px}
+
+/* 사진 */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
+.filters button{font:inherit;font-weight:700;font-size:15px;border:2px solid var(--brand);background:var(--paper);color:var(--brand);padding:6px 16px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--brand);color:#fff}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;list-style:none;margin:0;padding:0}
+.gallery li[hidden]{display:none}
+.gallery button{display:block;width:100%;padding:0;border:0;background:var(--plate);cursor:zoom-in;aspect-ratio:3/4;overflow:hidden}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
+.gallery button:hover img{transform:scale(1.03)}
+.gallery figcaption{font-size:14px;color:var(--steel);padding:6px 2px 0;line-height:1.45}
+.more-note{margin:22px 0 0;color:var(--steel)}
+.more-note a{color:var(--brand);font-weight:700}
+
+/* 도매·납품 물량 */
+.scale{background:var(--plate)}
+.sub-h{font-size:20px;color:var(--brand);margin:8px 0 14px}
+.videos{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;list-style:none;margin:0 0 32px;padding:0}
+.videos video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#000}
+@media (max-width:860px){.videos{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:520px){.videos{grid-template-columns:repeat(2,1fr);gap:8px}}
+
+/* 사진 크게 보기 */
+dialog.viewer{border:0;padding:0;background:transparent;max-width:min(92vw,900px);max-height:92vh}
+dialog.viewer::backdrop{background:#020c1fe6}
+dialog.viewer img{display:block;max-width:100%;max-height:82vh;margin:0 auto}
+dialog.viewer p{color:#fff;text-align:center;margin:10px 0 0;font-size:16px}
+.viewer-bar{display:flex;justify-content:space-between;gap:8px;margin-top:10px}
+.viewer-bar button{font:inherit;font-weight:700;background:#ffffff1f;color:#fff;border:1px solid #ffffff55;padding:8px 16px;cursor:pointer}
+
+/* 다른 품목 / 문의 */
+.other{background:var(--plate)}
+.other-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.other a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--paper);border:2px solid var(--brand);padding:22px 26px;text-decoration:none;font-family:var(--display);font-weight:900;font-size:21px;color:var(--brand)}
+.other a:hover{background:var(--brand);color:#fff}
+.other a small{display:block;font-family:var(--body);font-weight:500;font-size:15px;color:var(--steel)}
+.other a:hover small{color:#ffffffcc}
+.contact{border-bottom:none}
+.contact .sec-head .code{background:#fff;color:var(--brand)}
+.contact .sec-head h2{color:#fff}
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+.contact p{color:#ffffffd9;margin:0 0 20px;max-width:32em}
+.phone{font-family:var(--display);font-weight:900;font-size:clamp(28px,4vw,40px);color:#fff}
+.phone a{text-decoration:none}
+.contact ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.contact li{border-left:4px solid #7ab8ff;padding:4px 0 4px 16px}
+.contact li b{display:block;color:#a9cdfa;font-size:14px}
+footer{background:var(--brand-deep);color:#ffffffc0;font-size:14px;padding:22px 0 32px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.nmark{display:inline-grid;place-items:center;width:30px;height:30px;background:#fff;color:#03c75a;font-weight:900;font-size:18px;font-family:Arial,sans-serif}
+.float-blog{position:fixed;right:18px;bottom:76px;z-index:10;display:flex;align-items:center;gap:8px;background:#03c75a;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:999px;box-shadow:0 6px 18px #0003}
+.float-blog .nmark{width:22px;height:22px;font-size:14px;border-radius:4px}
+
+@media (max-width:860px){
+  .points{grid-template-columns:1fr}
+  .products{grid-template-columns:1fr}
+  .colors{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .contact-grid,.other-grid{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .top{padding:12px 16px}
+  nav{gap:12px;font-size:14px}
+  section{padding:48px 0}
+  .gallery{grid-template-columns:repeat(2,1fr);gap:8px}
+  .products li{grid-template-columns:88px 1fr;gap:14px}
+  .products img{width:88px;height:88px}
+  .colors li{gap:14px;padding:16px}
+  .colors .swatch{width:44px;height:44px}
+  .colors .swatch.num{font-size:20px}
+  .colors h3{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){.btn:hover{transform:none}.gallery img{transition:none}}
