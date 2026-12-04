@@ -132,7 +132,7 @@ dialog.viewer p{color:#fff;text-align:center;margin:10px 0 0;font-size:16px}
 footer{background:var(--brand-deep);color:#ffffffc0;font-size:14px;padding:22px 0 32px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .nmark{display:inline-grid;place-items:center;width:30px;height:30px;background:#fff;color:#03c75a;font-weight:900;font-size:18px;font-family:Arial,sans-serif}
-.float-blog{position:fixed;right:18px;bottom:76px;z-index:10;display:flex;align-items:center;gap:8px;background:#03c75a;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:999px;box-shadow:0 6px 18px #0003}
+.float-blog{position:fixed;right:18px;bottom:18px;z-index:10;display:flex;align-items:center;gap:8px;background:#03c75a;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:999px;box-shadow:0 6px 18px #0003}
 .float-blog .nmark{width:22px;height:22px;font-size:14px;border-radius:4px}
 
 @media (max-width:860px){
