@@ -143,6 +143,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .contact-grid,.other-grid{grid-template-columns:1fr}
 }
 @media (max-width:520px){
+  .float-blog{display:none}
   .wrap{padding:0 16px}
   .top{padding:12px 16px}
   nav{gap:12px;font-size:14px}
